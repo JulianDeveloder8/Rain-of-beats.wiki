@@ -15,7 +15,9 @@ Esta funcion esta en la ultima version 1.4.1 [Descargar aqui](https://github.com
 Ve al archivo objectsgame/LANG.lua
 Aqui puedes cambiar los textos:
 ***
+
 `
+
 local LANG = {}
 
 LANG.GameNameText = "RAIN OF BEATS"
@@ -23,4 +25,5 @@ LANG.GameInputText = "Presione T para jugar con teclado, M para jugar con mouse"
 LANG.GameEnd = "Fin del juego"
 
 return LANG
+
 `
