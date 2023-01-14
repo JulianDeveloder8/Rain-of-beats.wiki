@@ -16,8 +16,6 @@ Ve al archivo objectsgame/LANG.lua
 Aqui puedes cambiar los textos:
 ***
 
-`
-
 local LANG = {}
 
 LANG.GameNameText = "RAIN OF BEATS"
@@ -26,4 +24,5 @@ LANG.GameEnd = "Fin del juego"
 
 return LANG
 
-`
+> aaaaa
+
