@@ -28,6 +28,5 @@ Aqui puedes cambiar los textos:
 
 ##  Como iniciar tu mod
 Para iniciar el mod necesitas tener la extension: Love2d Made Easy.
-Cuando hayas instalado la extension y quieras probar el mod tienes que darle al boton:
-![image](https://cdn.discordapp.com/attachments/1035551048321990659/1063863401782181988/WhatsApp_Image_2023-01-14_at_17.52.43.jpeg)
-Este boton esta arriba a la derecha en visual studio
+Cuando hayas instalado la extension y quieras probar el mod tienes que darle al boton del corazon arriba a la derecha en visual studio.
+Al darle al boton se ejecutara el juego.
