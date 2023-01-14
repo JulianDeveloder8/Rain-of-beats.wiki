@@ -9,3 +9,4 @@ Necesitas tener instalado love framework [Descargalo desde aqui](https://love2d.
 Descarga la version del juego `CODE-1.0.zip` por ejemplo, pudes usar la version del juego que quieras.
 Extrae el archivo y arrastra la carpeta a visual studio code.
 Entra al archivo `main.lua`
+
