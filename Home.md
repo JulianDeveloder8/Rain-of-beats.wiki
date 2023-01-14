@@ -9,4 +9,18 @@ Necesitas tener instalado love framework [Descargalo desde aqui](https://love2d.
 Descarga la version del juego `CODE-1.0.zip` por ejemplo, pudes usar la version del juego que quieras.
 Extrae el archivo y arrastra la carpeta a visual studio code.
 Entra al archivo `main.lua`
+***
+## Como cambiar los textos del juego:
+Esta funcion esta en la ultima version 1.4.1 [Descargar aqui](https://github.com/JulianDeveloder8/Rain-of-beats/blob/main/CODE-1.4.1.zip)
+Ve al archivo objectsgame/LANG.lua
+Aqui puedes cambiar los textos:
+***
+`
+local LANG = {}
 
+LANG.GameNameText = "RAIN OF BEATS"
+LANG.GameInputText = "Presione T para jugar con teclado, M para jugar con mouse"
+LANG.GameEnd = "Fin del juego"
+
+return LANG
+`
